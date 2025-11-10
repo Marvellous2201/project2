@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+}
+
+body {
+    width: 0 auto;
+    font-family: serif;
+}
+
+.logo {
+    width: 300px;
+    padding: 50px;
+}
+
+.head {
+    width: 80%;
+}
+
+h1 {
+    font-size: 80px;
+    margin-left: 46px;
+    width: 80%;
+}
+
+span {
+    color: rgb(0, 0, 100);
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.beauty {
+    display: flex;
+    gap: 30px;
+    width: 70%;
+}
+
+.img {
+    width: 300px;
+}
+
+.text {
+    width: 30%;
+    padding-top: 35px;
+    color: rgb(0, 0, 0);
+}
+
+.cons {
+    display: flex;
+    gap: 30px;
+    width: 77%;
+}
+
+.text-1 {
+    width: 30%;
+    padding-top: 35px;
+    color: rgb(0, 0, 0);
+}
+
+.end {
+    text-align: end;
+    padding-right: 100px;
+}
+
+button {
+    color: rgb(6, 6, 90);
+    border: none;
+    font-size: 20px;
+    background-color: white;
+    cursor: pointer;
+}
+
+p {
+    color: rgb(43, 41, 41);
+}
